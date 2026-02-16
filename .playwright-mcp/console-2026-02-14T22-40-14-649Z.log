@@ -1,0 +1,55 @@
+[      92ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[     156ms] Error: Cannot find module '../chunks/ssr/[turbopack]_runtime.js'
+Require stack:
+- /Users/vigneshbhaskaran/Documents/coursera/uigen/.next/server/pages/_document.js
+- /Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/require.js
+- /Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/load-components.js
+- /Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/build/utils.js
+- /Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/build/swc/options.js
+- /Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/build/swc/index.js
+- /Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/build/next-config-ts/transpile-config.js
+- /Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/config.js
+- /Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/next.js
+- /Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1207:15)
+    at <unknown> (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/require-hook.js:55:36)
+    at Module._load (node:internal/modules/cjs/loader:1038:27)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/.next/server/pages/_document.js:2:17)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Module._load (node:internal/modules/cjs/loader:1091:12)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at requirePage (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/require.js:103:84)
+    at loadComponentsImpl (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/load-components.js:86:38)
+    at DevServer.findPageComponentsImpl (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/next-server.js:820:77)
+    at <unknown> (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/next-server.js:798:21)
+    at <unknown> (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/lib/trace/tracer.js:169:36)
+    at NoopContextManager.with (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/@opentelemetry/api/build/src/context/NoopContextManager.js:25:19)
+    at ContextAPI.with (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/@opentelemetry/api/build/src/api/context.js:60:46)
+    at NoopTracer.startActiveSpan (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/@opentelemetry/api/build/src/trace/NoopTracer.js:65:31)
+    at ProxyTracer.startActiveSpan (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/@opentelemetry/api/build/src/trace/ProxyTracer.js:36:24)
+    at <unknown> (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/lib/trace/tracer.js:151:103)
+    at NoopContextManager.with (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/@opentelemetry/api/build/src/context/NoopContextManager.js:25:19)
+    at ContextAPI.with (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/@opentelemetry/api/build/src/api/context.js:60:46)
+    at NextTracerImpl.trace (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/lib/trace/tracer.js:151:28)
+    at DevServer.findPageComponents (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/next-server.js:793:41)
+    at DevServer.findPageComponents (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/dev/next-dev-server.js:628:28)
+    at async DevServer.renderErrorToResponseImpl (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/base-server.js:2619:26)
+    at async pipe.req.req (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/base-server.js:2541:30)
+    at async DevServer.pipeImpl (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/base-server.js:1008:25)
+    at async NextNodeServer.handleCatchallRenderRequest (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/next-server.js:320:21)
+    at async DevServer.handleRequestImpl (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/base-server.js:900:17)
+    at async (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/dev/next-dev-server.js:371:20)
+    at async Span.traceAsyncFn (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/trace/trace.js:157:20)
+    at async DevServer.handleRequest (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/dev/next-dev-server.js:368:24)
+    at async invokeRender (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/lib/router-server.js:237:21)
+    at async handleRequest (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/lib/router-server.js:428:24)
+    at async requestHandlerImpl (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/lib/router-server.js:452:13)
+    at async Server.requestListener (file:///Users/vigneshbhaskaran/Documents/coursera/uigen/node_modules/next/dist/server/lib/start-server.js:158:13)
+[     178ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/favicon.ico:0
